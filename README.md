@@ -9,6 +9,7 @@ Use this library to write, rewrite or compare copy in a chosen style. Start with
 | [Unhinged](styles/unhinged.md) | Make a real point through exaggeration, incongruity or deadpan comedy. |
 | [Herald](styles/herald.md) | Tell people about something large with personal conviction, warmth and a rising, literary register. |
 | [Essayist](styles/essayist.md) | Think a question through in plain, calm first person, with hedges only where the doubt is. |
+| [Partnership](styles/partnership.md) | Write a personal sales email about where your team's work might fit with the recipient's. |
 
 ## Give the writer a brief
 
