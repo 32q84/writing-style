@@ -7,6 +7,9 @@ Use this library to write, rewrite or compare copy in a chosen style. Start with
 | [Builder](styles/builder.md) | Explain something as the person building or using it, speaking to peers. |
 | [Brand](styles/brand.md) | Present a product, capability or announcement with deliberate structure. |
 | [Unhinged](styles/unhinged.md) | Make a real point through exaggeration, incongruity or deadpan comedy. |
+| [Herald](styles/herald.md) | Tell people about something large with personal conviction, warmth and a rising, literary register. |
+| [Essayist](styles/essayist.md) | Think a question through in plain, calm first person, with hedges only where the doubt is. |
+| [Partnership](styles/partnership.md) | Write a personal sales email about where your team's work might fit with the recipient's. |
 
 ## Give the writer a brief
 
