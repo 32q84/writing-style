@@ -6,6 +6,7 @@ Use this library to write, rewrite or compare copy in a chosen style. Start with
 | --- | --- |
 | [Builder](styles/builder.md) | Explain something as the person building or using it, speaking to peers. |
 | [Brand](styles/brand.md) | Present a product, capability or announcement with deliberate structure. |
+| [Client communications](styles/client-communications.md) | Send a client a personal note about something you thought they might find useful. |
 | [Unhinged](styles/unhinged.md) | Make a real point through exaggeration, incongruity or deadpan comedy. |
 
 ## Give the writer a brief
